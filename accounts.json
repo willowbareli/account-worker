@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-10-04T11:44:59.672Z",
+  "updatedAt": "2026-10-18T13:03:00.833Z",
   "users": [
     {
       "id": "clover_1791114099875",
@@ -19,6 +19,15 @@
       "passwordHash": "34bf38757d01b1ac0da37a3a69f669586711f14a2f6cfbd97cfa5bbe62c4f5bd",
       "salt": "",
       "createdAt": "2026-10-04T11:44:59.672Z"
+    },
+    {
+      "id": "clover_1792328580833",
+      "name": "test",
+      "username": "testing",
+      "email": "test@sso.nt",
+      "passwordHash": "8f2fbcde119d74429494da21b108578e4a648874a2470bd4adb63c0f335e752b",
+      "salt": "",
+      "createdAt": "2026-10-18T13:03:00.833Z"
     }
   ]
 }
